@@ -3,11 +3,12 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:staj/login_page.dart';
-import 'package:staj/settings_page.dart';
 import 'package:video_player/video_player.dart';
 import 'package:webview_windows/webview_windows.dart';
 import 'package:window_manager/window_manager.dart';
+
+import 'login_page.dart';
+import 'settings_page.dart';
 
 class DisplayPage extends StatefulWidget {
   final List<LocalMediaItem> items;

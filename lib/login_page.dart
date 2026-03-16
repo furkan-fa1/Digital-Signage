@@ -3,12 +3,13 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:staj/display_page.dart';
-import 'package:staj/media_list.dart';
-import 'package:staj/services/file_service.dart';
-import 'package:staj/settings_page.dart';
-import 'package:staj/widgets/custom_text_field.dart';
 import 'package:window_manager/window_manager.dart';
+
+import 'display_page.dart';
+import 'media_list.dart';
+import 'services/file_service.dart';
+import 'settings_page.dart';
+import 'widgets/custom_text_field.dart';
 
 class LocalMediaItem {
   final File? file;
