@@ -27,7 +27,7 @@ class MediaItem {
 Future<List<MediaItem>> getMediaList(String serverId, String sign) async {
   final url = Uri.parse(
     "http://$serverId/restapi"
-    "?key=9d92ba40-8f9c-42ae-a2d1-bb8205ee29d4"
+    "?key=YOUR_API_KEY"
     "&method=videoList8"
     "&sign=$sign"
     "&deviceappversion=G001",
@@ -43,7 +43,7 @@ Future<List<MediaItem>> getMediaList(String serverId, String sign) async {
   final weatherDay = customData?["weatherDay"];
   final weatherForecast = customData?["weather"];
   List<MediaItem> items = [];
-  const String baseUrl = "http://161.97.84.17:1050";
+  const String baseUrl = "http://YOUR_IP_ADDRESS";
 
   final videoList = customData?["videoList"];
   if (videoList != null && videoList is List) {
