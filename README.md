@@ -23,11 +23,19 @@ Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyebi
 
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone [https://github.com/kullaniciadi/proje-adi.git](https://github.com/kullaniciadi/proje-adi.git)
+   git clone https://github.com/furkan-fa1/Digital-Signage.git
+
 2. Gerekli kütüphaneleri indirin:
     ```bash 
     flutter pub get
-3. Uygulamayı Windows ortamında derleyin ve çalıştırın:
+
+3. `lib/media_list.dart` dosyasını açın.
+
+4. `YOUR_API_KEY` yazan parametreyi, kurumun sağladığı geçerli bir REST API anahtarı ile değiştirin.
+
+5. Sunucu IP adresi (`serverId`) ve yetkilendirme şifresi (`sign`) kod içine sabitlenmemiştir; bu bilgiler uygulama başlatıldığında açılan giriş ekranından kullanıcı tarafından dinamik olarak girilmelidir.
+
+6. Uygulamayı Windows ortamında derleyin ve çalıştırın:
    ```bash
    flutter run -d windows
 
